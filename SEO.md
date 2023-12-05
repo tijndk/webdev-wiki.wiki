@@ -1,0 +1,3 @@
+[Zoekmachineoptimalisatie](https://codecrashers.nl/lesmateriaal/seo) (Search Engine Optimization) is tegenwoordig niet meer weg te denken uit het vakgebied webdevelopment. Je website mag dan wel prachtig eruit zien en functioneel goed in elkaar steken, als deze niet voldoende gevonden wordt op het internet dan heb je er vrij weinig aan.
+
+Google heeft complexe algoritmes ontworpen om zo relevant mogelijke zoekresultaten te presenteren aan gebruikers op de Search Engine Result Page. Het hoofddoel bij [SEO](https://codecrashers.nl/lesmateriaal/seo) is ervoor te zorgen dat jouw website op een gunstige positie terecht komt in die SERP.
